@@ -2,14 +2,10 @@ services:
   - type: web
     name: ting-karaoke-party-2027
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /health
     envVars:
       - key: PORT
         value: 8080
       - key: DATABASE_PATH
-        value: /var/data/ting.sqlite3
-    disk:
-      name: ting-karaoke-data
-      mountPath: /var/data
-      sizeGB: 1
+        value: /tmp/ting.sqlite3
