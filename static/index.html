@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909"><title>TING KARAOKE PARTY 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="ambient"></div><header class="topbar"><a class="brand" href="/"><span class="brand-mark">T</span><span>TING <b>KARAOKE</b><small>NEW YEAR PARTY 2027</small></span></a><span class="live-pill"><i></i> PARTY LIVE</span></header>
+<main id="app"><section class="hero"><div class="eyebrow">✦ THE GOLDEN NIGHT ✦</div><h1>TING <em>KARAOKE</em><br>PARTY 2027</h1><p class="lead">ค่ำคืนแห่งเสียงเพลง ความสนุก และความทรงจำดี ๆ</p><div class="hero-actions"><button class="btn gold" id="createOpen">✦ สร้างห้องปาร์ตี้</button><a class="btn outline" href="#join">เข้าร่วมห้อง</a></div></section>
+<section class="panel create-panel hidden" id="createPanel"><div class="panel-head"><div><small>HOST CONTROL</small><h2>สร้างห้องปาร์ตี้</h2></div><button class="icon-btn" id="closeCreate">×</button></div><label>ชื่อห้อง<input id="roomName" value="ปาร์ตี้ปีใหม่ 2027" maxlength="40"></label><label>รหัสผู้ดูแล (อย่างน้อย 4 ตัว)<input id="roomPin" type="password" minlength="4" placeholder="ตั้งรหัสผู้ดูแล"></label><button class="btn gold full" id="createRoom">สร้างห้องของฉัน</button></section>
+<section class="panel join-panel" id="join"><div class="panel-head"><div><small>JOIN THE PARTY</small><h2>เข้าร่วมห้อง</h2></div><span class="gold-icon">♬</span></div><label>รหัสห้อง<input id="joinCode" placeholder="เช่น A7K9P2Q" maxlength="10"></label><label>ชื่อเล่นของคุณ<input id="nickname" placeholder="เช่น มุก / บอย / แนน" maxlength="24"></label><button class="btn outline full" id="joinRoom">เข้าสู่ห้องเพลง</button><p class="hint">ไม่ต้องสมัครสมาชิก • ใช้เพียงชื่อเล่นและรหัสห้อง</p></section>
+<section class="credits">A collaborative music party experience · Inspired by <a href="https://github.com/Tonwalter888/WaterMusic" target="_blank" rel="noopener">WaterMusic</a> by Tonwalter888 · GPL-3.0</section></main>
+<div id="toast" role="status"></div><script src="/static/app.js"></script>
+</body></html>
